@@ -27,24 +27,54 @@
       },
       { threshold: 0.08 }
     );
-    reveals.forEach((el) => observer.observe(el));
+
+    requestAnimationFrame(() => {
+      reveals.forEach((el) => observer.observe(el));
+    });
   }
 
+  // Scroll-spy active state for top navigation
+  const navLinks = Array.from(document.querySelectorAll('.topnav a[href^="#"]'));
+  const sections = navLinks
+    .map((link) => document.querySelector(link.getAttribute("href")))
+    .filter(Boolean);
+
+  if (sections.length && "IntersectionObserver" in window) {
+    const navObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const id = `#${entry.target.id}`;
+          navLinks.forEach((link) => {
+            link.classList.toggle("active", link.getAttribute("href") === id);
+          });
+        });
+      },
+      { rootMargin: "-35% 0px -55% 0px" }
+    );
+    sections.forEach((sec) => navObserver.observe(sec));
+  }
+
+  // Copy email with toast feedback
   const emailBtn = document.getElementById("copy-email");
+  const toast = document.getElementById("toast");
   if (!emailBtn) return;
 
-  const original = emailBtn.textContent.trim();
-  let timer = null;
+  function showToast(message) {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add("show");
+    window.clearTimeout(showToast._timer);
+    showToast._timer = window.setTimeout(() => {
+      toast.classList.remove("show");
+    }, 2400);
+  }
 
   emailBtn.addEventListener("click", async () => {
-    const email = emailBtn.getAttribute("data-email") || original;
+    const email = emailBtn.getAttribute("data-email") || emailBtn.textContent.trim();
     try {
       await navigator.clipboard.writeText(email);
-      emailBtn.textContent = "Đã sao chép email";
-      window.clearTimeout(timer);
-      timer = window.setTimeout(() => {
-        emailBtn.textContent = original;
-      }, 1800);
+      showToast("Đã sao chép email: " + email);
     } catch {
       window.location.href = "mailto:" + email;
     }
