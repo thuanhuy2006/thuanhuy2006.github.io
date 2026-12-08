@@ -6,22 +6,25 @@
   <title>Hồ Huy Thuận — Game Developer Portfolio</title>
   <meta
     name="description"
-    content="Portfolio của Hồ Huy Thuận — Sinh viên năm 3 Kỹ thuật Phần mềm (UIT - ĐHQG-HCM). Các dự án game Unity (C#), Godot 4.7 và đồ án hợp tác ZingPlay Studio (VNG)."
+    content="Portfolio của Hồ Huy Thuận — Sinh viên năm 3 Kỹ thuật Phần mềm (UIT - ĐHQG-HCM). Các dự án game Unity (C#), Godot 4.7 và đồ án hợp tác UIT x ZPS (VNG)."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="ambient-top" aria-hidden="true"></div>
+
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="#top" class="site-name">Hồ Huy Thuận</a>
       <nav class="topnav" aria-label="Điều hướng">
         <a href="#projects">Dự án</a>
+        <a href="#prototypes">Prototypes</a>
         <a href="#info">Thông tin</a>
         <a href="cv.pdf" target="_blank" rel="noopener" class="nav-cv">CV (PDF)</a>
       </nav>
@@ -36,14 +39,17 @@
       </p>
       <p class="bio">
         Sinh viên năm 3 ngành Kỹ thuật Phần mềm tại Trường ĐH Công nghệ Thông tin – ĐHQG-HCM.
-        Mình tập trung lập trình gameplay, thiết kế màn chơi 3D và tối ưu hiệu năng trên Unity (C#)
-        và Godot, với 5 sản phẩm đã phát hành trên itch.io — trong đó có đồ án hợp tác cùng
-        ZingPlay Studio.
+        Tập trung lập trình gameplay, thiết kế màn chơi 3D và tối ưu hiệu năng trên Unity (C#)
+        và Godot, với 5 sản phẩm đã phát hành trên itch.io — trong đó có đồ án hợp tác UIT x ZPS (VNG).
       </p>
       <div class="intro-links">
         <a href="cv.pdf" target="_blank" rel="noopener" class="btn-primary">Tải CV (PDF)</a>
-        <a href="https://thuanhuy2006.itch.io/" target="_blank" rel="noopener" class="link-item">itch.io ↗</a>
-        <a href="https://github.com/thuanhuy2006" target="_blank" rel="noopener" class="link-item">GitHub ↗</a>
+        <a href="https://thuanhuy2006.itch.io/" target="_blank" rel="noopener" class="link-item">
+          itch.io <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://github.com/thuanhuy2006" target="_blank" rel="noopener" class="link-item">
+          GitHub <span class="arrow" aria-hidden="true">↗</span>
+        </a>
         <button
           type="button"
           class="link-btn"
@@ -59,7 +65,8 @@
       <h2 class="section-title">Dự án chính</h2>
 
       <div class="project-list">
-        <article class="project-item">
+        <!-- PROJECT 1 -->
+        <article class="project-card spotlight-card">
           <a
             href="https://tdsony.itch.io/hai-cau-cung-dung-do"
             target="_blank"
@@ -83,18 +90,27 @@
                 rel="noopener"
                 class="ext-link"
               >
-                Chơi trên itch.io ↗
+                Chơi trên itch.io <span class="arrow" aria-hidden="true">↗</span>
               </a>
             </div>
-            <p class="meta">Unity · C# · Top-down 3D · Nhóm 3 người · Đồ án cuối môn SE115.Q11</p>
+            <p class="meta">Unity · C# · 3D Physics Arena · Đồ án môn Phát triển Game (UIT) · Nhóm 3 người</p>
             <p class="summary">
-              Game hành động Top-down 3D lấy ý tưởng từ minigame cùng tên trong Honkai: Star Rail,
-              đóng gói bản chơi thử Windows trên itch.io.
+              Game đấu trường hành động va chạm vật lý Top-down 3D (lấy cảm hứng từ minigame cùng
+              tên trong Honkai: Star Rail) — người chơi điều khiển hải cẩu lao đụng, tấn công và tung
+              kỹ năng trong đấu trường 3D để hạ đối thủ và tích điểm.
             </p>
+
+            <div class="highlight-strip">
+              <span class="hl-item">Unity / C#</span>
+              <span class="hl-item">Full Player System</span>
+              <span class="hl-item">3D Physics Combat</span>
+              <span class="hl-item">Windows Build</span>
+            </div>
+
             <ul class="contrib-list">
               <li>
                 Trực tiếp lập trình toàn bộ hệ thống nhân vật chính (Hải cẩu): quản lý máu (HP),
-                cơ chế tấn công và bộ kỹ năng chiến đấu.
+                cơ chế lao đụng tấn công và bộ kỹ năng chiến đấu.
               </li>
               <li>
                 Xây dựng xử lý va chạm vật lý 3D giữa các thực thể, cách tính điểm và phối hợp nhóm
@@ -105,7 +121,8 @@
           </div>
         </article>
 
-        <article class="project-item">
+        <!-- PROJECT 2 -->
+        <article class="project-card spotlight-card reveal">
           <a
             href="https://suzukiharuto192.itch.io/group6-foxy-thelastguardian"
             target="_blank"
@@ -129,16 +146,25 @@
                 rel="noopener"
                 class="ext-link"
               >
-                Chơi trên itch.io ↗
+                Chơi trên itch.io <span class="arrow" aria-hidden="true">↗</span>
               </a>
             </div>
             <p class="meta">
-              Godot 4.7 · GDScript · Blender · Hợp tác ZingPlay Studio (VNG) · Nhóm 6 người · 10–12/2026
+              Godot 4.7 · GDScript · Blender · UIT x ZPS (VNG) · Nhóm 6 người · 10–12/2026
             </p>
             <p class="summary">
-              Game Top-down 3D khám phá và đánh quái đang ở giai đoạn Alpha Test; đóng góp 199 commits
-              (nhiều nhất nhóm), kết hợp Claude Code và Antigravity để tăng tốc phát triển và tự kiểm thử.
+              Game Top-down 3D khám phá và đánh quái đang ở giai đoạn Alpha Test; đóng góp chính vào
+              thiết kế màn chơi, tối ưu hiệu năng 3D và phát triển Chế độ Vô tận với quy trình
+              Claude Code, Antigravity và autotest kiểm chứng.
             </p>
+
+            <div class="highlight-strip">
+              <span class="hl-item hl-accent">199 commits</span>
+              <span class="hl-item">-56% lưới thừa</span>
+              <span class="hl-item">~4,5× giảm tam giác</span>
+              <span class="hl-item">GDD Endless Mode</span>
+            </div>
+
             <ul class="contrib-list">
               <li>
                 <strong>Map Sa Mạc (Map 2) &amp; Map Núi (Map 4):</strong> Viết tool procedural builder bằng
@@ -165,61 +191,61 @@
       </div>
     </section>
 
-    <section class="section">
+    <section id="prototypes" class="section reveal">
       <h2 class="section-title">Các prototype Unity khác</h2>
-      <div class="proto-list">
+      <div class="proto-grid">
         <a
           href="https://thuanhuy2006.itch.io/2d-platformer"
           target="_blank"
           rel="noopener"
-          class="proto-row"
+          class="proto-card spotlight-card"
         >
-          <div class="proto-main">
+          <div class="proto-top">
             <span class="proto-name">2D Platformer</span>
-            <span class="proto-desc">Đồ án ngắn xây dựng cơ chế di chuyển, nhảy và vượt chướng ngại vật 2D.</span>
-          </div>
-          <div class="proto-right">
             <span class="proto-tech">Unity · C#</span>
-            <span class="proto-go">itch.io ↗</span>
           </div>
+          <p class="proto-desc">
+            Đồ án ngắn xây dựng cơ chế di chuyển, nhảy, xử lý va chạm mặt đất và vượt chướng ngại vật 2D.
+          </p>
+          <span class="proto-go">Chơi trên itch.io <span class="arrow" aria-hidden="true">↗</span></span>
         </a>
 
         <a
           href="https://thuanhuy2006.itch.io/2d-shooter"
           target="_blank"
           rel="noopener"
-          class="proto-row"
+          class="proto-card spotlight-card"
         >
-          <div class="proto-main">
+          <div class="proto-top">
             <span class="proto-name">2D Shooter</span>
-            <span class="proto-desc">Đồ án ngắn luyện tập điều khiển bắn đạn, va chạm 2D và quản lý enemy.</span>
-          </div>
-          <div class="proto-right">
             <span class="proto-tech">Unity · C#</span>
-            <span class="proto-go">itch.io ↗</span>
           </div>
+          <p class="proto-desc">
+            Đồ án ngắn luyện tập điều khiển bắn đạn, phát hiện va chạm 2D và quản lý vòng đời enemy.
+          </p>
+          <span class="proto-go">Chơi trên itch.io <span class="arrow" aria-hidden="true">↗</span></span>
         </a>
 
         <a
           href="https://thuanhuy2006.itch.io/roll-a-ball"
           target="_blank"
           rel="noopener"
-          class="proto-row"
+          class="proto-card spotlight-card"
         >
-          <div class="proto-main">
+          <div class="proto-top">
             <span class="proto-name">Roll-a-ball</span>
-            <span class="proto-desc">Prototype 3D cơ bản về vật lý lăn bóng, thu thập vật phẩm và tính điểm.</span>
-          </div>
-          <div class="proto-right">
             <span class="proto-tech">Unity · C#</span>
-            <span class="proto-go">itch.io ↗</span>
           </div>
+          <p class="proto-desc">
+            Prototype 3D cơ bản về Rigidbody, vật lý lăn bóng, thu thập vật phẩm và tính điểm.
+          </p>
+          <span class="proto-go">Chơi trên itch.io <span class="arrow" aria-hidden="true">↗</span></span>
         </a>
       </div>
     </section>
 
-    <section id="info" class="section info-grid">
-      <div>
+    <section id="info" class="section info-grid reveal">
+      <div class="info-card spotlight-card">
         <h2 class="section-title">Kỹ thuật &amp; Công cụ</h2>
         <dl class="kv-list">
           <div class="kv-row">
@@ -241,7 +267,7 @@
         </dl>
       </div>
 
-      <div>
+      <div class="info-card spotlight-card">
         <h2 class="section-title">Học vấn</h2>
         <div class="edu-block">
           <p class="edu-school">Trường Đại học Công nghệ Thông tin – ĐHQG-HCM (UIT)</p>
