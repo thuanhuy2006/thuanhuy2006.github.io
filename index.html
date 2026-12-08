@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hồ Huy Thuận — Game Builder Portfolio (Unity · C# · Godot · AI Coding)</title>
+  <meta
+    name="description"
+    content="Portfolio của Hồ Huy Thuận — Sinh viên năm 3 Kỹ thuật Phần mềm (UIT - ĐHQG-HCM), định hướng Game Builder Intern. Unity/C#, Godot 4.7, AI-assisted game dev."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-orange" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-cyan" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">&gt;_</span>
+        <span>Hồ Huy Thuận</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Mở menu điều hướng"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-links" aria-label="Điều hướng chính">
+        <a href="#projects">Dự án Chính</a>
+        <a href="#prototypes">Unity Prototypes</a>
+        <a href="#workflow">AI Coding Workflow</a>
+        <a href="#skills">Kỹ năng</a>
+        <a href="#contact">Liên hệ</a>
+        <a href="cv.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+          Tải CV (PDF)
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Sẵn sàng thực tập · Game Builder Intern (TP.HCM)
+        </div>
+        <h1>
+          Biến ý tưởng game thành<br />
+          <span class="gradient-text">bản chơi được, nhanh nhất có thể.</span>
+        </h1>
+        <p class="hero-lead">
+          Mình là <strong>Hồ Huy Thuận</strong> — sinh viên năm 3 ngành Kỹ thuật Phần mềm
+          (<strong>UIT · ĐHQG-HCM</strong>, dự kiến tốt nghiệp 2028). Mình phát triển game bằng
+          <strong>Unity (C#)</strong> và <strong>Godot 4.7 (GDScript)</strong>, ứng dụng
+          <strong>Claude Code</strong>, <strong>Antigravity</strong> và <strong>Blender</strong> để
+          build nhanh, tối ưu hiệu năng 3D và tự kiểm chứng qua autotest.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Xem Dự án Nổi bật</a>
+          <a href="cv.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+            Tải CV (PDF)
+          </a>
+          <a
+            href="https://thuanhuy2006.itch.io/"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-ghost"
+          >
+            itch.io ↗
+          </a>
+          <a
+            href="https://github.com/thuanhuy2006"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-ghost"
+          >
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="stats-grid reveal">
+        <article class="stat-card">
+          <div class="stat-value">5</div>
+          <div class="stat-label">Game đã publish trên itch.io</div>
+          <div class="stat-note">4 game Unity/C# · 1 game Godot 3D</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-value">ZingPlay</div>
+          <div class="stat-label">Đồ án hợp tác Studio (VNG)</div>
+          <div class="stat-note">Foxy: The Last Guardian · Nhóm 6 người</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-value">~4,5×</div>
+          <div class="stat-label">Giảm tam giác mỗi khung hình</div>
+          <div class="stat-note">Cắt 56% lưới thừa Map Núi + rút tầm bóng</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-value">199</div>
+          <div class="stat-label">Commits đóng góp chính</div>
+          <div class="stat-note">Level 3D, Blender, Endless Mode &amp; Autotest</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">01 / DỰ ÁN TRỌNG TÂM</span>
+        <h2>Sản phẩm thực chiến &amp; vai trò kỹ thuật</h2>
+        <p>
+          Hai dự án cốt lõi minh chứng khả năng lập trình gameplay <strong>Unity/C#</strong>,
+          dựng level &amp; tối ưu <strong>Godot 3D</strong>, và quy trình ứng dụng
+          <strong>AI coding</strong> có kiểm chứng.
+        </p>
+      </div>
+
+      <div class="featured-stack">
+        <!-- PROJECT 1: HAI CAU CUNG DUNG DO -->
+        <article class="project-feature reveal">
+          <div class="project-media">
+            <img
+              src="https://img.itch.zone/aW1nLzI0OTc4ODk4LnBuZw==/original/bW2Um1.png"
+              alt="Ảnh bìa game Hải Cẩu Cưng Đụng Độ trên itch.io"
+              loading="lazy"
+            />
+            <span class="media-badge badge-unity">Unity · C#</span>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Top-down 3D Action</span>
+              <span>·</span>
+              <span>Đồ án cuối môn SE115.Q11</span>
+              <span>·</span>
+              <span>Nhóm 3 người</span>
+            </div>
+            <h3>Hải Cẩu Cưng Đụng Độ</h3>
+            <p class="project-summary">
+              Game hành động Top-down 3D xây dựng bằng <strong>Unity &amp; C#</strong>, lấy ý tưởng
+              từ minigame <em>Hải Cẩu Cưng Đụng Độ</em> trong Honkai: Star Rail, đã đóng gói bản
+              chơi thử Windows trên itch.io.
+            </p>
+
+            <div class="detail-box">
+              <h4>Hệ thống C# trực tiếp lập trình (Nhân vật chính — Hải cẩu)</h4>
+              <ul>
+                <li><strong>Hệ thống máu (HP):</strong> Quản lý trạng thái sống/chết và nhận sát thương theo thời gian thực.</li>
+                <li><strong>Cơ chế tấn công &amp; kỹ năng:</strong> Xử lý input, kích hoạt đòn đánh và bộ kỹ năng chiến đấu của hải cẩu.</li>
+                <li><strong>Xử lý va chạm &amp; tính điểm:</strong> Va chạm vật lý 3D giữa các thực thể và cập nhật điểm số theo core loop trận đấu.</li>
+              </ul>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">Unity</span>
+              <span class="tag">C#</span>
+              <span class="tag">Top-down 3D</span>
+              <span class="tag">3D Physics</span>
+              <span class="tag">Gameplay Systems</span>
+            </div>
+
+            <div class="project-actions">
+              <a
+                href="https://tdsony.itch.io/hai-cau-cung-dung-do"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-primary btn-sm"
+              >
+                Chơi trên itch.io ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: FOXY THE LAST GUARDIAN -->
+        <article class="project-feature reveal">
+          <div class="project-media">
+            <img
+              src="https://img.itch.zone/aW1nLzMzMjQwOTkyLmpwZw==/original/Mmb5yq.jpg"
+              alt="Ảnh bìa game Foxy: The Last Guardian trên itch.io"
+              loading="lazy"
+            />
+            <span class="media-badge badge-godot">Godot 4.7 · AI Coding · ZingPlay Studio</span>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Top-down 3D Exploration &amp; Combat</span>
+              <span>·</span>
+              <span>Hợp tác ZingPlay Studio (VNG)</span>
+              <span>·</span>
+              <span>~3 tháng (10–12/2026) · Nhóm 6 người · Alpha Test</span>
+            </div>
+            <h3>Foxy: The Last Guardian</h3>
+            <p class="project-summary">
+              Game hành động phiêu lưu Top-down 3D hợp tác cùng <strong>ZingPlay Studio (VNG)</strong>.
+              Đóng góp <strong>199 commits</strong> (nhiều nhất nhóm), kết hợp <strong>Claude Code</strong>,
+              <strong>Antigravity</strong> và <strong>Blender</strong> cho thiết kế màn chơi, tối ưu hiệu năng
+              và tự đề xuất phát triển <strong>Chế độ Vô tận (Endless Mode)</strong>.
+            </p>
+
+            <div class="subgrid-3">
+              <div class="mini-detail">
+                <h4>1. Map Sa Mạc &amp; Map Núi</h4>
+                <p>
+                  Thiết kế Map 2 &amp; Map 4 bằng procedural builder (GDScript) và asset Blender;
+                  cắt thấp vách nam tối ưu camera top-down, chống nhảy tắt/kẹt map và viết autotest cổng boss.
+                </p>
+              </div>
+              <div class="mini-detail">
+                <h4>2. Tối ưu 3D &amp; Shader</h4>
+                <p>
+                  Xóa <strong>56%</strong> lưới địa hình/cây đá ngoài tầm nhìn camera và rút tầm đổ bóng,
+                  giảm <strong>~4,5×</strong> số tam giác/frame; viết shader lửa &amp; ánh sáng giả không cần đèn thật.
+                </p>
+              </div>
+              <div class="mini-detail">
+                <h4>3. Chế độ Vô tận (Tự đề xuất)</h4>
+                <p>
+                  Tự nghiên cứu (HSR Currency Wars, TFT) &amp; viết <strong>GDD</strong>; xây dựng
+                  <code>EndlessRunManager</code> (<strong>20</strong> trang bị, <strong>16</strong> Lõi,
+                  <strong>6</strong> Echo), <code>EndlessBossBridge</code>, UI shop, cân bằng chỉ số,
+                  E2E autotest &amp; chạy Alpha Test qua Google Forms.
+                </p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">Godot 4.7</span>
+              <span class="tag">GDScript</span>
+              <span class="tag">Claude Code</span>
+              <span class="tag">Antigravity</span>
+              <span class="tag">Blender</span>
+              <span class="tag">GDD / Game Design</span>
+              <span class="tag">3D Optimization</span>
+              <span class="tag">E2E Autotest</span>
+            </div>
+
+            <div class="project-actions">
+              <a
+                href="https://suzukiharuto192.itch.io/group6-foxy-thelastguardian"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-primary btn-sm"
+              >
+                Chơi trên itch.io ↗
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- UNITY MINI-PROTOTYPES -->
+    <section id="prototypes" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">02 / UNITY MINI-PROTOTYPES</span>
+        <h2>Các prototype nền tảng bằng Unity &amp; C#</h2>
+        <p>
+          3 đồ án ngắn môn học giúp rèn kỹ năng dựng nhanh core mechanic, vật lý 2D/3D và
+          đóng gói bản chơi được lên itch.io.
+        </p>
+      </div>
+
+      <div class="proto-grid">
+        <article class="proto-card reveal">
+          <div class="proto-thumb">
+            <img
+              src="https://img.itch.zone/aW1nLzI0NDA3OTQ4LnBuZw==/original/ReNHqn.png"
+              alt="Ảnh bìa game 2D Platformer trên itch.io"
+              loading="lazy"
+            />
+          </div>
+          <div class="proto-content">
+            <div class="proto-top">
+              <h3>2D Platformer</h3>
+              <span class="tag-mini">Unity · C#</span>
+            </div>
+            <p>
+              Đồ án ngắn xây dựng cơ chế di chuyển, nhảy, xử lý va chạm mặt đất và vượt chướng ngại vật 2D.
+            </p>
+            <a
+              href="https://thuanhuy2006.itch.io/2d-platformer"
+              target="_blank"
+              rel="noopener"
+              class="text-link"
+            >
+              Chơi trên itch.io ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="proto-card reveal">
+          <div class="proto-thumb proto-svg">
+            <svg viewBox="0 0 320 180" role="img" aria-label="Minh họa prototype 2D Shooter">
+              <rect width="320" height="180" fill="#0f172a" />
+              <circle cx="80" cy="90" r="18" fill="#f97316" />
+              <polygon points="96,82 114,90 96,98" fill="#fdba74" />
+              <rect x="135" y="87" width="18" height="6" rx="3" fill="#22d3ee" />
+              <rect x="175" y="87" width="18" height="6" rx="3" fill="#22d3ee" />
+              <polygon points="235,62 260,82 235,102" fill="#ef4444" opacity="0.85" />
+              <polygon points="255,105 280,125 255,145" fill="#ef4444" opacity="0.65" />
+              <text x="16" y="28" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">UNITY 2D · SHOOTER PROTOTYPE</text>
+            </svg>
+          </div>
+          <div class="proto-content">
+            <div class="proto-top">
+              <h3>2D Shooter</h3>
+              <span class="tag-mini">Unity · C#</span>
+            </div>
+            <p>
+              Đồ án ngắn luyện tập điều khiển bắn đạn, phát hiện va chạm 2D và quản lý vòng đời enemy.
+            </p>
+            <a
+              href="https://thuanhuy2006.itch.io/2d-shooter"
+              target="_blank"
+              rel="noopener"
+              class="text-link"
+            >
+              Chơi trên itch.io ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="proto-card reveal">
+          <div class="proto-thumb proto-svg">
+            <svg viewBox="0 0 320 180" role="img" aria-label="Minh họa prototype Roll-a-ball">
+              <rect width="320" height="180" fill="#0f172a" />
+              <polygon points="40,135 160,105 280,135 160,165" fill="#1e293b" stroke="#334155" stroke-width="2" />
+              <circle cx="135" cy="116" r="18" fill="#22d3ee" />
+              <circle cx="129" cy="110" r="5" fill="#cffafe" opacity="0.7" />
+              <rect x="200" y="96" width="16" height="16" transform="rotate(25 208 104)" fill="#f97316" />
+              <rect x="85" y="102" width="14" height="14" transform="rotate(15 92 109)" fill="#f97316" />
+              <text x="16" y="28" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">UNITY 3D · ROLL-A-BALL</text>
+            </svg>
+          </div>
+          <div class="proto-content">
+            <div class="proto-top">
+              <h3>Roll-a-ball</h3>
+              <span class="tag-mini">Unity · C#</span>
+            </div>
+            <p>
+              Prototype 3D cơ bản làm quen Rigidbody, vật lý lăn bóng, thu thập vật phẩm và đếm điểm.
+            </p>
+            <a
+              href="https://thuanhuy2006.itch.io/roll-a-ball"
+              target="_blank"
+              rel="noopener"
+              class="text-link"
+            >
+              Chơi trên itch.io ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- AI CODING WORKFLOW -->
+    <section id="workflow" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">03 / QUY TRÌNH GAME BUILDER</span>
+        <h2>Ứng dụng AI Coding nhưng luôn kiểm soát chất lượng</h2>
+        <p>
+          AI giúp tăng tốc dựng prototype và tài sản 3D, nhưng chất lượng sản phẩm đến từ việc viết
+          spec rõ ràng, tự kiểm tra bằng autotest và sửa trực tiếp các lỗi logic/hiệu năng.
+        </p>
+      </div>
+
+      <div class="workflow-grid">
+        <article class="workflow-step reveal">
+          <div class="step-num">01</div>
+          <h3>Viết Spec &amp; GDD trước khi code</h3>
+          <p>
+            Xác định rõ mục tiêu, ràng buộc và core loop (như tài liệu Design Spec cho Chế độ Vô tận)
+            để AI sinh code đúng kiến trúc, không phá chế độ chơi sẵn có.
+          </p>
+        </article>
+        <article class="workflow-step reveal">
+          <div class="step-num">02</div>
+          <h3>Rapid Build với AI &amp; Blender</h3>
+          <p>
+            Kết hợp <strong>Claude Code</strong> &amp; <strong>Antigravity</strong> để tạo tool dựng map
+            procedural, UI cửa hàng, và dựng object 3D qua <strong>Blender</strong> với tốc độ cao.
+          </p>
+        </article>
+        <article class="workflow-step reveal">
+          <div class="step-num">03</div>
+          <h3>Tự kiểm chứng &amp; Tối ưu</h3>
+          <p>
+            Viết E2E autotest (boss gate, Endless Mode), cắt bỏ <strong>56%</strong> lưới ngoài góc camera
+            để giảm <strong>~4,5×</strong> số tam giác/khung hình và khắc phục kẹt tường vô hình.
+          </p>
+        </article>
+        <article class="workflow-step reveal">
+          <div class="step-num">04</div>
+          <h3>Alpha Test &amp; Iterate</h3>
+          <p>
+            Đưa bản build lên itch.io và thu thập phản hồi người chơi thực tế qua Google Forms để
+            điều chỉnh màn chơi, chỉ số và trải nghiệm ở các bản cập nhật tiếp theo.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS & EDUCATION -->
+    <section id="skills" class="section container">
+      <div class="two-col">
+        <div class="panel reveal">
+          <span class="eyebrow">04 / KỸ NĂNG ĐÃ MỞ KHOÁ</span>
+          <h2>Bộ công cụ kỹ thuật</h2>
+          <div class="skill-groups">
+            <div>
+              <h4>Game Engines &amp; Lập trình</h4>
+              <div class="tag-row">
+                <span class="tag tag-accent">Unity</span>
+                <span class="tag tag-accent">C#</span>
+                <span class="tag tag-accent">Godot 4.7</span>
+                <span class="tag">GDScript</span>
+                <span class="tag">SQL (cơ bản)</span>
+              </div>
+            </div>
+            <div>
+              <h4>AI Coding &amp; Asset Pipeline</h4>
+              <div class="tag-row">
+                <span class="tag tag-accent">Claude Code</span>
+                <span class="tag tag-accent">Antigravity</span>
+                <span class="tag">Blender</span>
+                <span class="tag">Shader (lửa &amp; ánh sáng)</span>
+                <span class="tag">Git / GitHub</span>
+              </div>
+            </div>
+            <div>
+              <h4>Thiết kế &amp; Kiểm thử Game</h4>
+              <div class="tag-row">
+                <span class="tag tag-accent">GDD / Game Design</span>
+                <span class="tag">3D Level Design</span>
+                <span class="tag">Tối ưu hiệu năng 3D</span>
+                <span class="tag">E2E Autotest</span>
+                <span class="tag">Alpha Test (Google Forms)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel reveal">
+          <span class="eyebrow">05 / HỌC VẤN &amp; ĐỊNH HƯỚNG</span>
+          <h2>Trường ĐH Công nghệ Thông tin – ĐHQG-HCM</h2>
+          <div class="edu-box">
+            <div class="edu-badge">Sinh viên năm 3</div>
+            <p class="edu-major">Ngành Kỹ thuật Phần mềm (Software Engineering)</p>
+            <p class="edu-meta">Khu vực: TP. Hồ Chí Minh · Năm tốt nghiệp dự kiến: <strong>2028</strong></p>
+            <hr class="divider" />
+            <p class="edu-note">
+              Đang tìm kiếm cơ hội thực tập <strong>Game Builder Intern</strong> toàn thời gian tại TP.HCM
+              để trực tiếp ghép cặp làm prototype hybrid casual, học hỏi quy trình test số liệu và
+              ship game thực tế cùng đội ngũ chuyên gia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <div class="contact-card reveal">
+        <div>
+          <span class="eyebrow">06 / LIÊN HỆ</span>
+          <h2>Kết nối &amp; xem bản build mới nhất</h2>
+          <p>
+            Mọi sản phẩm chơi thử đều được đăng tải công khai trên itch.io và mã nguồn/dự án trên GitHub.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <button type="button" class="btn btn-primary" id="copy-email-btn" data-email="thuanhuyho2006@gmail.com">
+            Sao chép Email: thuanhuyho2006@gmail.com
+          </button>
+          <a href="cv.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+            Xem CV PDF
+          </a>
+          <a href="https://thuanhuy2006.itch.io/" target="_blank" rel="noopener" class="btn btn-ghost">
+            itch.io ↗
+          </a>
+          <a href="https://github.com/thuanhuy2006" target="_blank" rel="noopener" class="btn btn-ghost">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Hồ Huy Thuận · Game Builder Portfolio</span>
+      <span>TP. Hồ Chí Minh, Việt Nam</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
