@@ -117,15 +117,6 @@ code {
   color: var(--text);
 }
 
-.nav-cv {
-  color: var(--accent);
-  font-weight: 600;
-}
-
-.nav-cv:hover {
-  color: var(--accent-hover);
-}
-
 /* Intro */
 .intro {
   padding: 44px 0 34px;
@@ -162,6 +153,7 @@ code {
 .btn-primary {
   display: inline-flex;
   align-items: center;
+  gap: 6px;
   padding: 9px 17px;
   border-radius: 7px;
   background: var(--accent);
@@ -574,8 +566,7 @@ a:hover .arrow {
 }
 
 @media (max-width: 520px) {
-  .topnav a[href="#prototypes"],
-  .topnav a[href="#info"] {
+  .topnav a[href="#prototypes"] {
     display: none;
   }
 }
